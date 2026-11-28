@@ -89,6 +89,17 @@ public class StartSettingsUserControlModel : PropertyChangedBase
     } = ConfigFactory.CurrentConfig.Gui.StartUpSettings.RunDirectly;
 
     /// <summary>
+    /// Gets or sets a value indicating whether to show the cancelable countdown before startup auto-run.
+    /// </summary>
+    public bool StartupAutoRunCountdown
+    {
+        get; set {
+            SetAndNotify(ref field, value);
+            ConfigFactory.CurrentConfig.Gui.StartUpSettings.StartupAutoRunCountdown = value;
+        }
+    } = ConfigFactory.CurrentConfig.Gui.StartUpSettings.StartupAutoRunCountdown;
+
+    /// <summary>
     /// Gets or sets a value indicating whether to skip startup auto-run when restarting immediately for an update
     /// (auto-install or choosing restart now). Choosing “later” then starting MAA manually is a normal launch.
     /// </summary>
