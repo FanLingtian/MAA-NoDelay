@@ -1837,6 +1837,8 @@ DEBUG 目录下保存的图片有数量限制，超出后会自动清理旧图�
     <system:String x:Key="Settings.Startup.AdditionCommand">附加命令</system:String>
     <system:String x:Key="Settings.Startup.AdditionCommand.Tip" xml:space="preserve">附加命令用于指定模拟器启动参数（如 ｢--instance 1｣ 表示启动 1 号实例）。&#10;不同模拟器的命令格式不同，通常包括实例编号、窗口模式等参数，请参考您使用的模拟器文档</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.EmulatorOnly">即将自动启动模拟器，是否取消？</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable">自动运行前显示 10 秒倒计时</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable.Tip">启动 MAA 后自动运行任务或启动模拟器 / PC 客户端前，弹出 10 秒可取消的倒计时。&#10;关闭后将跳过倒计时，直接执行。</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.PcClientOnly">即将自动启动 PC 客户端，是否取消？</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndEmulator">即将自动运行任务并启动模拟器，是否取消？</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndPcClient">即将自动运行任务并启动 PC 客户端，是否取消？</system:String>

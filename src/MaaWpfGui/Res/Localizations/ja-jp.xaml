@@ -1839,6 +1839,8 @@ DEBUGディレクトリに保存される画像には数量制限があり、超
     <system:String x:Key="Settings.Startup.AdditionCommand">追加コマンド</system:String>
     <system:String x:Key="Settings.Startup.AdditionCommand.Tip" xml:space="preserve">エミュレーター起動パラメータの追加コマンド（例：｢--instance 1｣ は 1 番インスタンス）。&#10;コマンド形式はエミュレーターにより異なり、通常はインスタンス番号やウィンドウモードなどを含みます。</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.EmulatorOnly">まもなくエミュレータを自動起動します。キャンセルしますか？</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable">自動実行前に 10 秒のカウントダウンを表示</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable.Tip">MAA 起動後にタスクを自動実行する、またはエミュレータ / PC クライアントを起動する前に、キャンセル可能な 10 秒のカウントダウンを表示します。&#10;無効にするとカウントダウンをスキップしてすぐに実行します。</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.PcClientOnly">まもなく PC クライアントを自動起動します。キャンセルしますか？</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndEmulator">まもなくタスクを自動実行し、エミュレータを起動します。キャンセルしますか？</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndPcClient">まもなくタスクを自動実行し、PC クライアントを起動します。キャンセルしますか？</system:String>

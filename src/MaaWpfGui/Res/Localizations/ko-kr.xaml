@@ -1837,6 +1837,8 @@ OF-1 스테이지가 개방되지 않은 경우에는 선택하지 마세요.</s
     <system:String x:Key="Settings.Startup.AdditionCommand">추가 변수</system:String>
     <system:String x:Key="Settings.Startup.AdditionCommand.Tip" xml:space="preserve">에뮬레이터 실행 매개변수 추가 명령 (예: ｢--instance 1｣ 은 1 번 인스턴스).&#10;명령 형식은 에뮬레이터마다 다르며 일반적으로 인스턴스 번호나 창 모드 등을 포함합니다.</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.EmulatorOnly">곧 에뮬레이터를 자동 실행합니다. 취소할까요?</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable">자동 실행 전 10초 카운트다운 표시</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable.Tip">MAA 실행 후 작업을 자동 실행하거나 에뮬레이터 / PC 클라이언트를 시작하기 전에 취소 가능한 10초 카운트다운을 표시합니다.&#10;끄면 카운트다운 없이 바로 실행합니다.</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.PcClientOnly">곧 PC 클라이언트를 자동 실행합니다. 취소할까요?</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndEmulator">곧 작업을 자동 실행하고 에뮬레이터를 시작합니다. 취소할까요?</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndPcClient">곧 작업을 자동 실행하고 PC 클라이언트를 시작합니다. 취소할까요?</system:String>
