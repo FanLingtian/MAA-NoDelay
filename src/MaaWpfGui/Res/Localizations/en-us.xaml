@@ -1836,6 +1836,8 @@ When difficulty ≥ N6, 6★ Hope cost +1; some squads may be unable to recruit 
     <system:String x:Key="Settings.Startup.AdditionCommand">Additional command arguments</system:String>
     <system:String x:Key="Settings.Startup.AdditionCommand.Tip" xml:space="preserve">Additional commands for emulator parameters (e.g. ｢--instance 1｣ for instance 1).&#10;Command formats vary by emulator, typically including instance numbers and window modes, please consult your emulator's documentation.</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.EmulatorOnly">About to start the emulator automatically. Cancel?</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable">Show 10-second countdown before auto-run</system:String>
+    <system:String x:Key="Settings.Startup.AutoRunCountdown.Enable.Tip">Before auto-running tasks or starting the emulator / PC client after MAA launches, show a 10-second countdown that can be canceled.&#10;When disabled, the countdown is skipped and auto-run starts immediately.</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.PcClientOnly">About to start the PC client automatically. Cancel?</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndEmulator">About to auto-run tasks and start the emulator. Cancel?</system:String>
     <system:String x:Key="Settings.Startup.AutoRunCountdown.TaskAndPcClient">About to auto-run tasks and start the PC client. Cancel?</system:String>

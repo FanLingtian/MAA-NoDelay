@@ -24,6 +24,12 @@ public partial class StartUpSettings : NotifyPropertyChangedWithValue
     public bool RunDirectly { get; set; }
 
     /// <summary>
+    /// Gets or sets a value indicating whether to show the 10-second cancelable countdown
+    /// before startup auto-run (run tasks / start connection target). Defaults to <see langword="true"/>.
+    /// </summary>
+    public bool StartupAutoRunCountdown { get; set; } = true;
+
+    /// <summary>
     /// 更新后 ｢立即重启｣ 时是否跳过 ｢启动后直接运行 / 启动模拟器｣ 。
     /// 默认开启：｢自动安装更新包｣ 或更新提示中选择立即重启时，在该重启链写入 <c>--skip-startup-auto-run</c>。
     /// 选择 ｢稍后｣ 再手动启动不属于该链，仍按正常启动流程执行。

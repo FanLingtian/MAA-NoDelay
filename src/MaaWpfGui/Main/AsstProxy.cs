@@ -783,8 +783,8 @@ public class AsstProxy
                     return;
                 }
 
-                // 会自动开任务或连接目标时，先给 10 秒反悔倒计时（不强制拉起主窗口）
-                if (runDirectly || openConnectionTarget)
+                // 会自动开任务或连接目标时，先给 10 秒反悔倒计时（不强制拉起主窗口）；可在启动设置中关闭
+                if ((runDirectly || openConnectionTarget) && SettingsViewModel.StartSettings.StartupAutoRunCountdown)
                 {
                     string tipKey = (runDirectly, openConnectionTarget, isPcConnection) switch {
                         (true, true, true) => "Settings.Startup.AutoRunCountdown.TaskAndPcClient",
