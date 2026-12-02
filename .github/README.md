@@ -3,9 +3,9 @@
 基于 [MaaAssistantArknights（MAA）](https://github.com/MaaAssistantArknights/MaaAssistantArknights) 的个人修改版：为「启动 MAA 后自动运行任务 / 自动拉起模拟器前的 10 秒倒计时」增加一个可关闭的设置开关。
 
 > [!IMPORTANT]
-> **当前兼容的最新版本：MAA v6.23.2（Windows x64）**
+> **当前兼容的最新版本：MAA v6.23.3（Windows x64）**
 >
-> 补丁包只适用于上述版本，其他版本请按下文「迁移到新版本」自行重新编译。
+> 补丁包只适用于对应版本。旧版本的补丁包见 [Releases](https://github.com/FanLingtian/MAA-NoDelay/releases)，其他版本请按下文「迁移到新版本」自行重新编译。
 
 ## 与官方版本的区别
 
@@ -18,9 +18,9 @@
 
 ## 给已安装的 MAA 打补丁
 
-适用于已安装官方 **v6.23.2 x64** 的用户。补丁只替换 GUI 程序集 `MAA.dll`，会自动备份原文件。
+适用于已安装官方 **v6.23.3 x64** 的用户。补丁只替换 GUI 程序集 `MAA.dll`，会自动备份原文件。
 
-1. 从 [Releases](https://github.com/FanLingtian/MAA-NoDelay/releases/tag/v6.23.2-nodelay) 下载 `MAA-NoDelay-v6.23.2-x64.zip` 并解压。
+1. 从 [Releases](https://github.com/FanLingtian/MAA-NoDelay/releases/tag/v6.23.3-nodelay) 下载 `MAA-NoDelay-v6.23.3-x64.zip` 并解压。
 2. 退出 MAA。
 3. 在解压出的目录中执行（将路径换成你的 MAA 安装目录）：
 
@@ -37,16 +37,17 @@ powershell -ExecutionPolicy Bypass -File .\restore.ps1 -InstallDir "<你的 MAA 
 ```
 
 > [!WARNING]
-> 官方自动更新会覆盖 `MAA.dll`，补丁随之失效。如需在新版本上继续使用，请等待本项目适配或自行迁移。
+> 官方自动更新会覆盖 `MAA.dll`，补丁随之失效。更新后请下载对应新版本的补丁包重新应用；**不要用旧版本补丁包的 `restore.ps1` 还原**，否则会把 GUI 退回旧版本。
 
 ## 从源码编译
 
-需要 .NET 10 SDK。版本号须与已安装的 MAA 一致（以 v6.23.2 为例），否则程序会被识别为开发版：
+需要 .NET 10 SDK。版本号须与已安装的 MAA 一致（以 v6.23.3 为例），否则程序会被识别为开发版。后三个 `-p` 参数用于避免把本机路径编进 `MAA.dll`：
 
 ```powershell
 dotnet restore src/MaaWpfGui/MaaWpfGui.csproj -p:Platform=x64
 dotnet publish src/MaaWpfGui/MaaWpfGui.csproj --no-restore -c Release -p:Platform=x64 `
-  -p:Version=6.23.2 -p:FileVersion=6.23.2 -p:AssemblyVersion=6.23.2 -p:InformationalVersion=v6.23.2 `
+  -p:Version=6.23.3 -p:FileVersion=6.23.3 -p:AssemblyVersion=6.23.3 -p:InformationalVersion=v6.23.3 `
+  -p:ContinuousIntegrationBuild=true -p:DebugType=none -p:DebugSymbols=false `
   -o build/patch-publish
 ```
 
@@ -57,9 +58,9 @@ dotnet publish src/MaaWpfGui/MaaWpfGui.csproj --no-restore -c Release -p:Platfor
 改动集中在一个提交中，可直接移植到官方新版本：
 
 ```powershell
-git fetch upstream
+git fetch upstream --tags
 git switch -c feat/startup-countdown-toggle-vX.Y.Z vX.Y.Z   # 官方发布标签
-git cherry-pick 289f269707   # 倒计时开关提交
+git cherry-pick 649d55af6b   # 倒计时开关提交
 ```
 
 然后按「从源码编译」重新生成 `MAA.dll`，并同步更新本文的兼容版本号。
